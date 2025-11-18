@@ -1,0 +1,4 @@
+Recommendations (auto-generated):
+1) If did_search >> booking conversion is low, prioritize search-to-booking flow (improve search results, quick booking CTA).
+2) If mobile/device traffic is high but conversion is low vs desktop, prioritize mobile checkout UX.
+3) For sessions with short lengths but booking requests, consider streamlining 'one-click' flows.
